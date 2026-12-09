@@ -1,0 +1,2 @@
+# maven-timeout-repro
+Maven PR checks timeout repro
